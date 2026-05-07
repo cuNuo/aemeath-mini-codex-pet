@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "launch-marketing": {
+      "source": "refoundai/lenny-skills",
+      "sourceType": "github",
+      "skillPath": "skills/launch-marketing/SKILL.md",
+      "computedHash": "d16cdbc8c00dd8dbd85ddd8721f16f2a56368e20846448a455931ca3399fc97f"
+    },
+    "rednote-skill": {
+      "source": "mrmao007/rednote-skills",
+      "sourceType": "github",
+      "skillPath": "skills/rednote-skills/SKILL.md",
+      "computedHash": "9dba85f87ad7a9ecacd68572e4aa0907badd5453a7244a88c2607f9b5fa1765e"
+    },
+    "social-media-posts": {
+      "source": "jezweb/claude-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/social-media/skills/social-media-posts/SKILL.md",
+      "computedHash": "b441e172fb2cd236a09798459769e15be79d6ef7fd6dc87e41504059aef76dba"
+    }
+  }
+}
