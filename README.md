@@ -56,6 +56,13 @@
 
 ## 安装
 
+推荐从 [Releases](https://github.com/cuNuo/aemeath-mini-codex-pet/releases/latest) 下载 `aemeath-mini-codex-pet-v1.0.0.zip`。解压后会得到可直接安装的两个文件：
+
+```text
+pet.json
+spritesheet.webp
+```
+
 把 `dist` 目录里的两个文件复制到你的 Codex 自定义宠物目录：
 
 ```text

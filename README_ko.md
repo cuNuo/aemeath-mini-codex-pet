@@ -56,6 +56,13 @@
 
 ## 설치
 
+권장 방법: [Releases](https://github.com/cuNuo/aemeath-mini-codex-pet/releases/latest)에서 `aemeath-mini-codex-pet-v1.0.0.zip`을 다운로드하세요. 압축을 풀면 설치에 필요한 두 파일이 나옵니다.
+
+```text
+pet.json
+spritesheet.webp
+```
+
 `dist` 폴더의 두 파일을 Codex 커스텀 펫 디렉터리에 복사합니다.
 
 ```text

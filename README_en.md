@@ -56,6 +56,13 @@
 
 ## Installation
 
+Recommended: download `aemeath-mini-codex-pet-v1.0.0.zip` from [Releases](https://github.com/cuNuo/aemeath-mini-codex-pet/releases/latest). After extraction, you will get the two files needed for installation:
+
+```text
+pet.json
+spritesheet.webp
+```
+
 Copy the two files from `dist` into your Codex custom pet directory:
 
 ```text
