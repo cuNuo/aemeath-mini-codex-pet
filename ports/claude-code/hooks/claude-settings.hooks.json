@@ -1,0 +1,26 @@
+{
+  "__comment": "Reference only. Prefer `bash install.sh` (it merges + backs up + fills in absolute paths). Otherwise replace <PORT_DIR> with the absolute path to ports/claude-code and merge this `hooks` object into the top level of ~/.claude/settings.json.",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "bash <PORT_DIR>/hooks/hook.sh wave" } ] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "bash <PORT_DIR>/hooks/hook.sh run" } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "*", "hooks": [ { "type": "command", "command": "bash <PORT_DIR>/hooks/hook.sh run" } ] }
+    ],
+    "PostToolUse": [
+      { "matcher": "*", "hooks": [ { "type": "command", "command": "bash <PORT_DIR>/hooks/hook.sh run" } ] }
+    ],
+    "Notification": [
+      { "hooks": [ { "type": "command", "command": "bash <PORT_DIR>/hooks/hook.sh waiting" } ] }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "bash <PORT_DIR>/hooks/hook.sh review" } ] }
+    ],
+    "SubagentStop": [
+      { "hooks": [ { "type": "command", "command": "bash <PORT_DIR>/hooks/hook.sh review" } ] }
+    ]
+  }
+}
